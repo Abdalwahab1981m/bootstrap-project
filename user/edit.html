@@ -198,28 +198,43 @@
 
     <main class="d-flex flex-nowrap">
 
-        <div class="d-flex flex-column flex-shrink-0 p-3 text-bg-dark" style="width: 280px">
-            <a href="/" class="d-flex align-items-center mb-3 mb-md-0 me-md-auto text-white text-decoration-none">
+        <div id="sidebarId" class="position-relative d-flex flex-column flex-shrink-0 p-3 text-bg-dark sidebar">
+            <a href="../index.html"
+                class="d-flex align-items-center mb-3 mb-md-0 me-md-auto text-white text-decoration-none">
                 <i class="bi bi-lightning-charge"></i>
-                <span class="fs-4">Sidebar</span>
+                <span class="fs-4 sidebar-text">Sidebar</span>
+
+
+                <span style="right: 10px; top: 2px;" class="position-absolute  badge ">
+                    <button class="btn" onclick="toggleSidebar()">
+
+                        <i class="bi bi-x-circle"></i>
+
+                    </button>
+                </span>
+
+
+
             </a>
             <hr />
             <ul class="nav nav-pills flex-column mb-auto">
                 <li class="nav-item">
-                    <a href="/" class="nav-link text-white" aria-current="page">
+                    <a href="../index.html" class="nav-link text-white" aria-current="page">
                         <svg class="bi pe-none me-2" width="16" height="16" aria-hidden="true">
                             <use xlink:href="#home"></use>
                         </svg>
-                        Home
+                        <span class="sidebar-text">Home</span>
                     </a>
                 </li>
 
                 <li>
-                    <a href="../user/add.html" class="nav-link text-white active">
+                    <!-- <a href="./user/add.html" class="nav-link text-white"> الكود قبل التجربة -->
+                    <a href="./user/add.html" class="nav-link text-white">
                         <svg class="bi pe-none me-2" width="16" height="16" aria-hidden="true">
                             <use xlink:href="#people-circle"></use>
                         </svg>
-                        Add Customers
+                        <span class="sidebar-text">Add Customers</span>
+
                     </a>
                 </li>
             </ul>
@@ -227,8 +242,8 @@
             <div class="dropdown">
                 <a href="#" class="d-flex align-items-center text-white text-decoration-none dropdown-toggle"
                     data-bs-toggle="dropdown" aria-expanded="false">
-                    <img src="../img/1.png" alt="" width="32" height="32" class="rounded-circle me-2" />
-                    <strong>Abd Alohab</strong>
+                    <img src="./img/1.png" alt="" width="32" height="32" class="rounded-circle me-2" />
+                    <strong class="sidebar-text">Abd Alohab</strong>
                 </a>
                 <ul class="dropdown-menu dropdown-menu-dark text-small shadow">
                     <li><a class="dropdown-item" href="#">New project...</a></li>
@@ -353,7 +368,9 @@
 
     </main>
     <script src="../js/bootstrap.bundle.min.js" class="astro-vvvwv3sm"></script>
-    <script src=".../js/sidebars.js" class="astro-vvvwv3sm"></script>
+    <script src="../js/sidebars.js" class="astro-vvvwv3sm"></script>
+    <script src="../js/main.js"></script>
+
 </body>
 
 </html>

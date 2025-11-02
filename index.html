@@ -132,6 +132,7 @@
       </path>
     </symbol>
   </svg>
+
   <div class="dropdown position-fixed bottom-0 end-0 mb-3 me-3 bd-mode-toggle">
     <button class="btn btn-bd-primary py-2 dropdown-toggle d-flex align-items-center" id="bd-theme" type="button"
       aria-expanded="false" data-bs-toggle="dropdown" aria-label="Toggle theme (auto)">
@@ -198,19 +199,31 @@
 
   <main class="d-flex flex-nowrap">
 
-    <div class="d-flex flex-column flex-shrink-0 p-3 text-bg-dark" style="width: 280px">
-      <a href="/" class="d-flex align-items-center mb-3 mb-md-0 me-md-auto text-white text-decoration-none">
+    <div id="sidebarId" class="position-relative d-flex flex-column flex-shrink-0 p-3 text-bg-dark sidebar">
+      <a href="./index.html" class="d-flex align-items-center mb-3 mb-md-0 me-md-auto text-white text-decoration-none">
         <i class="bi bi-lightning-charge"></i>
-        <span class="fs-4">Sidebar</span>
+        <span class="fs-4 sidebar-text">Sidebar</span>
+
+
+        <span style="right: 10px; top: 2px;" class="position-absolute  badge ">
+          <button class="btn" onclick="toggleSidebar()">
+
+            <i class="bi bi-x-circle"></i>
+
+          </button>
+        </span>
+
+
+
       </a>
       <hr />
       <ul class="nav nav-pills flex-column mb-auto">
         <li class="nav-item">
-          <a href="/" class="nav-link active" aria-current="page">
+          <a href="./index.html" class="nav-link active" aria-current="page">
             <svg class="bi pe-none me-2" width="16" height="16" aria-hidden="true">
               <use xlink:href="#home"></use>
             </svg>
-            Home
+            <span class="sidebar-text">Home</span>
           </a>
         </li>
 
@@ -220,7 +233,8 @@
             <svg class="bi pe-none me-2" width="16" height="16" aria-hidden="true">
               <use xlink:href="#people-circle"></use>
             </svg>
-            Add Customers
+            <span class="sidebar-text">Add Customers</span>
+
           </a>
         </li>
       </ul>
@@ -229,7 +243,7 @@
         <a href="#" class="d-flex align-items-center text-white text-decoration-none dropdown-toggle"
           data-bs-toggle="dropdown" aria-expanded="false">
           <img src="./img/1.png" alt="" width="32" height="32" class="rounded-circle me-2" />
-          <strong>Abd Alohab</strong>
+          <strong class="sidebar-text">Abd Alohab</strong>
         </a>
         <ul class="dropdown-menu dropdown-menu-dark text-small shadow">
           <li><a class="dropdown-item" href="#">New project...</a></li>
@@ -248,7 +262,11 @@
     <section class="w-100 ">
       <nav class="navbar bg-body-tertiary">
         <div class="container-fluid justify-content-center justify-content-md-between">
-          <a class="navbar-brand fw-medium fs-3 mb-1 mb-md-0">course<sup>4</sup>arab</a>
+          <a class="navbar-brand fw-medium fs-3 mb-1 mb-md-0">
+
+
+            course<sup>4</sup>arab
+          </a>
           <form class="d-flex" role="search">
             <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search" />
             <button class="btn btn-outline-success" type="submit">Search</button>
@@ -272,27 +290,152 @@
         <tbody>
           <tr>
             <th scope="row">1</th>
-            <td>test1</td>
-            <td>test2</td>
-            <td>test3</td>
-            <td>test4</td>
-            <td>test5</td>
-            <td>test6</td>
-            <td>test7</td>
+            <td>Ali Hassan</td>
+            <td>Male</td>
+            <td>Egypt</td>
+            <td>30</td>
+            <td>1 days ago</td>
+            <td>
+              <a data-bs-toggle="tooltip" data-bs-title="view details عرض التفاصيل" data-bs-placement="top"
+                class="btn btn-primary btn-sm" href="./user/view.html">
+                <i class="bi bi-eye"></i>
+              </a>
+              <a data-bs-toggle="tooltip" data-bs-title="Edit user تعديل" data-bs-placement="top"
+                class="btn btn-primary btn-sm" href="./user/edit.html">
+                <i class="bi bi-pencil"></i>
+              </a>
+              <button data-bs-toggle="tooltip" data-bs-title="Delete user حذف" data-bs-placement="top"
+                class="btn btn-danger btn-sm">
+                <i class="bi bi-trash"></i>
+              </button>
+            </td>
           </tr>
+
           <tr>
             <th scope="row">2</th>
-            <td>test1</td>
-            <td>test2</td>
-            <td>test3</td>
-            <td>test4</td>
-            <td>test5</td>
-            <td>test6</td>
+            <td>Layla Sayed</td>
+            <td>Female</td>
+            <td>Saudi Arabia</td>
+            <td>15</td>
+            <td>2 days ago</td>
             <td>
-
-
               <a data-bs-toggle="tooltip" data-bs-title="view details عرض التفاصيل" data-bs-placement="top"
-                class=" btn btn-primary btn-sm" href="./user/view.html">
+                class="btn btn-primary btn-sm" href="./user/view.html">
+                <i class="bi bi-eye"></i>
+              </a>
+              <a data-bs-toggle="tooltip" data-bs-title="Edit user تعديل" data-bs-placement="top"
+                class="btn btn-primary btn-sm" href="./user/edit.html">
+                <i class="bi bi-pencil"></i>
+              </a>
+              <button data-bs-toggle="tooltip" data-bs-title="Delete user حذف" data-bs-placement="top"
+                class="btn btn-danger btn-sm">
+                <i class="bi bi-trash"></i>
+              </button>
+            </td>
+          </tr>
+
+          <tr>
+            <th scope="row">3</th>
+            <td>Zeyad Mohsen</td>
+            <td>Male</td>
+            <td>Morocco</td>
+            <td>11</td>
+            <td>3 days ago</td>
+            <td>
+              <a data-bs-toggle="tooltip" data-bs-title="view details عرض التفاصيل" data-bs-placement="top"
+                class="btn btn-primary btn-sm" href="./user/view.html">
+                <i class="bi bi-eye"></i>
+              </a>
+              <a data-bs-toggle="tooltip" data-bs-title="Edit user تعديل" data-bs-placement="top"
+                class="btn btn-primary btn-sm" href="./user/edit.html">
+                <i class="bi bi-pencil"></i>
+              </a>
+              <button data-bs-toggle="tooltip" data-bs-title="Delete user حذف" data-bs-placement="top"
+                class="btn btn-danger btn-sm">
+                <i class="bi bi-trash"></i>
+              </button>
+            </td>
+          </tr>
+
+          <tr>
+            <th scope="row">4</th>
+            <td>Nour Ahmed</td>
+            <td>Female</td>
+            <td>Ukraine</td>
+            <td>10</td>
+            <td>2 days ago</td>
+            <td>
+              <a data-bs-toggle="tooltip" data-bs-title="view details عرض التفاصيل" data-bs-placement="top"
+                class="btn btn-primary btn-sm" href="./user/view.html">
+                <i class="bi bi-eye"></i>
+              </a>
+              <a data-bs-toggle="tooltip" data-bs-title="Edit user تعديل" data-bs-placement="top"
+                class="btn btn-primary btn-sm" href="./user/edit.html">
+                <i class="bi bi-pencil"></i>
+              </a>
+              <button data-bs-toggle="tooltip" data-bs-title="Delete user حذف" data-bs-placement="top"
+                class="btn btn-danger btn-sm">
+                <i class="bi bi-trash"></i>
+              </button>
+            </td>
+          </tr>
+
+          <tr>
+            <th scope="row">5</th>
+            <td>Fatma Ali</td>
+            <td>Female</td>
+            <td>France</td>
+            <td>35</td>
+            <td>2 days ago</td>
+            <td>
+              <a data-bs-toggle="tooltip" data-bs-title="view details عرض التفاصيل" data-bs-placement="top"
+                class="btn btn-primary btn-sm" href="./user/view.html">
+                <i class="bi bi-eye"></i>
+              </a>
+              <a data-bs-toggle="tooltip" data-bs-title="Edit user تعديل" data-bs-placement="top"
+                class="btn btn-primary btn-sm" href="./user/edit.html">
+                <i class="bi bi-pencil"></i>
+              </a>
+              <button data-bs-toggle="tooltip" data-bs-title="Delete user حذف" data-bs-placement="top"
+                class="btn btn-danger btn-sm">
+                <i class="bi bi-trash"></i>
+              </button>
+            </td>
+          </tr>
+
+          <tr>
+            <th scope="row">6</th>
+            <td>Ali Hassan</td>
+            <td>Male</td>
+            <td>Egypt</td>
+            <td>30</td>
+            <td>1 days ago</td>
+            <td>
+              <a data-bs-toggle="tooltip" data-bs-title="view details عرض التفاصيل" data-bs-placement="top"
+                class="btn btn-primary btn-sm" href="./user/view.html">
+                <i class="bi bi-eye"></i>
+              </a>
+              <a data-bs-toggle="tooltip" data-bs-title="Edit user تعديل" data-bs-placement="top"
+                class="btn btn-primary btn-sm" href="./user/edit.html">
+                <i class="bi bi-pencil"></i>
+              </a>
+              <button data-bs-toggle="tooltip" data-bs-title="Delete user حذف" data-bs-placement="top"
+                class="btn btn-danger btn-sm">
+                <i class="bi bi-trash"></i>
+              </button>
+            </td>
+          </tr>
+
+          <tr>
+            <th scope="row">7</th>
+            <td>Layla Sayed</td>
+            <td>Female</td>
+            <td>Saudi Arabia</td>
+            <td>15</td>
+            <td>2 days ago</td>
+            <td>
+              <a data-bs-toggle="tooltip" data-bs-title="view details عرض التفاصيل" data-bs-placement="top"
+                class="btn btn-primary btn-sm" href="./user/view.html">
                 <i class="bi bi-eye"></i>
               </a>
               <a data-bs-toggle="tooltip" data-bs-title="Edit user تعديل" data-bs-placement="top"
@@ -317,6 +460,7 @@
   </main>
   <script src="./js/bootstrap.bundle.min.js" class="astro-vvvwv3sm"></script>
   <script src="./js/sidebars.js" class="astro-vvvwv3sm"></script>
+  <script src="./js/main.js"></script>
 </body>
 
 </html>
